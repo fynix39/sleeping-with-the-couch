@@ -8,11 +8,21 @@ median, so this revision changes angle entirely: the pillow is
 not a gross-out witness, it is a jealous partner. The whole joke
 is one double meaning -- sleeping *with* the couch -- landed in
 a single beat after the classic breakup opener.
+
+Final polish kept the wording at 59 characters: "again" turns a
+one-off nap into a forgiven pattern, and a third beat (smelling
+the cushions) was cut because it would blunt the clean snap of
+that last word.
 """
 
 import os
 
-LINE = "We need to talk. You've been sleeping with the couch again."
+# Two beats, kept apart so the structure reads at a glance: the
+# classic breakup opener sets the register, then the punchline
+# lands the double meaning in "sleeping with".
+OPENER = "We need to talk."
+PUNCHLINE = "You've been sleeping with the couch again."
+LINE = f"{OPENER} {PUNCHLINE}"
 
 
 def main() -> None:
